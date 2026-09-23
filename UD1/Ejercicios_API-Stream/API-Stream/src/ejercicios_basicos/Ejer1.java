@@ -1,3 +1,5 @@
+package ejercicios_basicos;
+
 import java.util.List;
 import java.util.function.Predicate;
 

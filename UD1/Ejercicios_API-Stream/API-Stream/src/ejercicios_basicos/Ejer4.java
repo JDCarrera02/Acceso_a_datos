@@ -1,3 +1,5 @@
+package ejercicios_basicos;
+
 import java.util.Random;
 import java.util.function.Supplier;
 
