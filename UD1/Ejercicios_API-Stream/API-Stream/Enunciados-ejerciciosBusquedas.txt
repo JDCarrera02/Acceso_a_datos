@@ -1,0 +1,26 @@
+Ejercicio 1:
+Crea una clase Fruta con al menos dos atributos, nombre y color.
+Crea una lista con diferentes frutas. Llámala frutería
+Obtén una lista de Strings, que contenga el nombre de las frutas que contenía la frutería.
+
+Ejercicio 2:
+Utiliza la misma estructura del ejercicio 1, y ahora imprime por pantalla los colores de las
+diferentes frutas. (No pueden aparecer colores repetidos.)
+
+Ejercicio 3:
+Crea una lista de números.
+Usando stream, calcula la suma de los cuadrados de todos los números de la lista.
+
+Ejercicio 4:
+Crea la clase persona con al menos los atributos nombre y edad.
+- Ordenar una lista de personas por edad de forma descendente
+- Imprimimos la lista de personas ordenada por nombre de forma ascendente
+
+Ejercicio 5:
+Crea la clase empleado con al menos los atributos: nombre, departamento.
+- Crea varios empleados y agrupar la lista de empleados por departamento.
+- Agrupamos los empleados por departamento y contamos cuantos empleados hay en
+cada departamento.
+- Dado un departamento mostraremos sus empleados. Por ejemplo, muestra los
+empleados de ventas.
+- Dado un nombre de empleado, mostraremos su departamento.
