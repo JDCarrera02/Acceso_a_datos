@@ -69,7 +69,7 @@ public class Ejer5 {
 
         // Dado un nombre, mostrar departamento
         String nombreBuscado = "Pedro";
-        
+
         String departamento = empleados.stream()
                 .filter(e -> e.getNombre().equalsIgnoreCase(nombreBuscado))
                 .map(Empleado::getDepartamento)
